@@ -3,9 +3,9 @@
 The free **EdgeMixer Live script** for [Edge Mixer](https://marketplace.elgato.com/), the touch mixer for Ableton Live on the CORSAIR XENEON EDGE.
 
 **Download the latest version:**
-https://github.com/Uplift3r/edge-mixer-releases/releases/latest/download/EdgeMixer-LiveScript.zip
+https://github.com/appliftedlabs/edge-mixer-releases/releases/latest/download/EdgeMixer-LiveScript.zip
 
-This link always gives the newest release. All versions and their notes are under [Releases](https://github.com/Uplift3r/edge-mixer-releases/releases).
+This link always gives the newest release. All versions and their notes are under [Releases](https://github.com/appliftedlabs/edge-mixer-releases/releases).
 
 ## Install (once per PC)
 1. Download the zip above.
